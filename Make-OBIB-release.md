@@ -1,35 +1,30 @@
-1. **Merge development version of OBIB** 
+1. **Make EuPathDB ontology release file** 
 
-The OBIB development OWL files are in biobanking/ontology repository under src. Merged obi_dev.owl with all its imported OWL files. 
+* git clone EuPath-ontology repository
 
-2. **Run script to generate inferred is-a axioms and obtain obib.owl which in merged obib owl file with inferred axioms**
+* Run "Makefile" in the EuPath-ontology repository, it will generate the release file, eupath.owl, under the same directory of "Makefile".
 
-3. **Review the obib.owl**
+2. **Review the eupath.owl**
 
-4. **Fix issues**
-  * clean up multiple labels and definitions of IAO_0000115 (definition) (caused by imports, IAO:definition from different versions of IAO used by different ontologies)
+* review eupath.owl and fix issues in the development version if there is any. Rerun Makefile if any changes made in the development version.
 
-5. **Edit ontology metadata in obib.owl** 
-  * Add ontology version IRI following OBO Foundry policy in the format: http://purl.obolibrary.org/obo/yyyy-mm-dd/obib.owl
-  * Add any information associated with this release
-
-6. **Go through Github release process**
-  * Click 'release' at top menu bar at biobanking/ontology page (https://github.com/biobanking/ontology) or go to page: https://github.com/biobanking/ontology/releases 
+3. **Go through Github release process**
+  * Click 'release' at top menu bar at EuPath-ontology/EuPath-ontology page (https://github.com/EuPath-ontology/EuPath-ontology) or go to page: https://github.com/EuPath-ontology/EuPath-ontology/releases
   * Click 'draft a new release' button on the release page
   * Fill the release associated information in the form 
-       * Provide the release date in the format yyyymmdd as tag version
+       * Provide the release date in the format yyyy-mm-dd as tag version
        * Provide release title
        * Provide release notes (can be edited later)
   * Check "This is a pre-release" when we consider it is a release candidate for review
   * Click "Publish release"
   * When we decide to make the official release, go to the release page and uncheck "This is a pre-release".
 
-7. **Add PURL for new release**
-  * Go to OBIB purl configuration file on oboFoundry purl repository:
-https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/obib.yml
-  * Point obib.owl to location of the latest release file
-  * Add version IRI to the latest release file
+4. **Add new release PURL**
+  * Go to EuPathDB ontology purl configuration file on oboFoundry purl repository:
+https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/eupath.yml
+  * Point eupath.owl to location of the latest release file under "products:" section
+  * Add version IRI to the latest release file under "entries:" section
 
-8. **The latest release will be uploaded automatically to the ontoBee and Bioportal**
+5. **The latest release will be uploaded automatically to the ontoBee and Bioportal**
   * The ontobee server loads new version of ontology every weekend
   * The bioportal will add index to the new ontology. Generally, it will take about 1 week for making a new ontology ready to show on the site. 
