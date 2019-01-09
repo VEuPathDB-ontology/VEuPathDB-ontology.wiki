@@ -24,6 +24,7 @@
 https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/eupath.yml
   * Point eupath.owl to location of the latest release file under "products:" section
   * Add version IRI to the latest release file under "entries:" section
+  * Create pull request after changes made and wait for automatic validation and administrator approve the changes
 
 5. **The latest release will be uploaded automatically to the ontoBee and Bioportal**
   * The ontobee server loads new version of ontology every weekend
