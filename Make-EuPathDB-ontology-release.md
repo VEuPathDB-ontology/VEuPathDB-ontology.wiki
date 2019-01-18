@@ -2,11 +2,11 @@
 
 * git clone EuPath-ontology repository
 
-* Run "Makefile" in the EuPath-ontology repository, it will generate the release file, eupath.owl, under the same directory of "Makefile".
+* Run "Makefile" in the EuPath-ontology repository, it will generate the release file, eupath.owl, in the same directory as "Makefile".
 
-2. **Review the eupath.owl**
+2. **Review eupath.owl**
 
-* review eupath.owl and fix issues in the development version if there is any. Rerun Makefile if any changes made in the development version.
+* review eupath.owl and fix issues in the development version if there are any. Rerun Makefile if any changes made in the development version.
 
 3. **Go through Github release process**
   * Click 'release' at top menu bar at EuPath-ontology/EuPath-ontology page (https://github.com/EuPath-ontology/EuPath-ontology) or go to page: https://github.com/EuPath-ontology/EuPath-ontology/releases
@@ -22,10 +22,11 @@
 4. **Add new release PURL**
   * Go to EuPathDB ontology purl configuration file on oboFoundry purl repository:
 https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/eupath.yml
+  * Click the edit button to make the following two changes:
   * Point eupath.owl to location of the latest release file under "products:" section
-  * Add version IRI to the latest release file under "entries:" section
-  * Create pull request after changes made and wait for automatic validation and administrator approve the changes
+  * Add the new version IRI to the latest release file under "entries:" section
+  * Create a pull request after making the changes and wait for automatic validation and administrator approval of the changes
 
-5. **The latest release will be uploaded automatically to the ontoBee and Bioportal**
-  * The ontobee server loads new version of ontology every weekend
-  * The bioportal will add index to the new ontology. Generally, it will take about 1 week for making a new ontology ready to show on the site. 
+5. **The latest release will be uploaded automatically to ontoBee and Bioportal**
+  * The ontobee server will load the new ontology version over the weekend
+  * Bioportal will index the new ontology version. Generally, it will take about 1 week to make a new ontology version ready to show on the site. 
