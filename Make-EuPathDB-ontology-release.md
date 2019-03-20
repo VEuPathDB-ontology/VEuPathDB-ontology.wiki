@@ -15,9 +15,8 @@
        * Provide the release date in the format yyyy-mm-dd as tag version
        * Provide release title
        * Provide release notes (can be edited later)
-  * Check "This is a pre-release" when we consider it is a release candidate for review
-  * Click "Publish release"
-  * When we decide to make the official release, go to the release page and uncheck "This is a pre-release".
+  * Check "This is a pre-release" when we consider it is a release candidate for review. Then click "Publish release"
+  * When we decide to make the official release, go to the release page and uncheck "This is a pre-release". Then click "Publish release"
 
 4. **Add new release PURL**
   * Go to EuPathDB ontology purl configuration file on oboFoundry purl repository:
