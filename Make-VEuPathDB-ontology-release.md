@@ -1,6 +1,6 @@
-1. **Make EuPathDB ontology release file** 
+1. **Make VEuPathDB ontology release file** 
 
-* git clone EuPath-ontology repository
+* git clone VEuPathDB-ontology repository
 
 * Run "Makefile" in the EuPath-ontology repository, it will generate the release file, eupath.owl, in the same directory as "Makefile".
 
@@ -9,7 +9,7 @@
 * review eupath.owl and fix issues in the development version if there are any. Rerun Makefile if any changes made in the development version.
 
 3. **Go through Github release process**
-  * Click 'release' at top menu bar at EuPath-ontology/EuPath-ontology page (https://github.com/EuPath-ontology/EuPath-ontology) or go to page: https://github.com/EuPath-ontology/EuPath-ontology/releases
+  * Click 'release' at top menu bar at VEuPathDB-ontology/VEuPathDB-ontology page (https://github.com/VEuPathDB-ontology/VEuPathDB-ontology) or go to page: https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/releases
   * Click 'draft a new release' button on the release page
   * Fill the release associated information in the form 
        * Provide the release date in the format yyyy-mm-dd as tag version
@@ -19,7 +19,7 @@
   * When we decide to make the official release, go to the release page and uncheck "This is a pre-release". Then click "Publish release"
 
 4. **Add new release PURL**
-  * Go to EuPathDB ontology purl configuration file on oboFoundry purl repository:
+  * Go to VEuPathDB ontology purl configuration file on oboFoundry purl repository:
 https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/eupath.yml
   * Click the edit button to make the following two changes:
   * Point eupath.owl to location of the latest release file under "products:" section
