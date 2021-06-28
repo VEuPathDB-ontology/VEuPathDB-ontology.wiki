@@ -2,7 +2,7 @@
 
 * git clone VEuPathDB-ontology repository
 
-* Run "Makefile" in the VEuPathDB-ontology repository, it will generate the release file, eupath.owl, in the same directory as "Makefile".
+* Run "Makefile" in the VEuPathDB-ontology repository by command `make`, it will generate the release file, eupath.owl, in the same directory as "Makefile".
 
 2. **Review eupath.owl**
 
