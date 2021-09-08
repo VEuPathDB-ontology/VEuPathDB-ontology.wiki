@@ -12,4 +12,4 @@
 * replace 'rdfs:subClassOf' by 'rdf:type'
 <br>Note: The OWL file will look weird after replacement, better open in the Protege and save it for making nice format OWL file.
 
-6. Run `git diff` to check new generated OWL files under /src/ontology/OntoFox-input/OntoFox_outputs/ to make sure the changes are correct before commit to the github repository
+6. Run `git diff` to check new generated OWL files under /src/ontology/imports/ to make sure the changes are correct before commit to the github repository
