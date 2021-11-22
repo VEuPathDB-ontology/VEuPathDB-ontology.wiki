@@ -1,4 +1,4 @@
-* [make imports](make-imports)
+* [make imports](Make-commands#make-imports)
 * [make modules](make-modules)
 * [make test](make-test)
 * [make](make)
