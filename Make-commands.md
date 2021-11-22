@@ -4,7 +4,7 @@
 * [make](make)
 * [make clean](make-clean)
 
-### make imports
+### <a id="make-imports">make imports</a>
 -- **Update import OWL files using OntoFox**
 
 1. Update the local git repository
