@@ -1,8 +1,8 @@
 * [make imports](Make-commands#make-imports)
-* [make modules](make-modules)
-* [make test](make-test)
-* [make](make)
-* [make clean](make-clean)
+* [make modules](Make-commands#make-modules)
+* [make test](Make-commands#make-test)
+* [make](Make-commands#make)
+* [make clean](Make-commands#make-clean)
 
 ### <a id="make-imports">make imports</a>
 -- **Update import OWL files using OntoFox**
