@@ -26,6 +26,7 @@ https://github.com/OBOFoundry/purl.obolibrary.org/blob/master/config/eupath.yml
   * Add the new version IRI to the latest release file under "entries:" section
   * Create a pull request after making the changes and wait for automatic validation and administrator approval of the changes
 
-5. **The latest release will be uploaded automatically to ontoBee and Bioportal**
+5. **The latest release should be uploaded automatically to ontoBee, OLS and Bioportal**
   * The ontobee server will load the new ontology version over the weekend
   * Bioportal will index the new ontology version. Generally, it will take about 1 week to make a new ontology version ready to show on the site. 
+  * We need to check whether the new release uploaded correctly 
