@@ -13,4 +13,17 @@ Many project variables are Boolean information items that indicate whether some 
 Terms describing how many instances of an entity are present are classified under STATO:count and are labeled beginning with "number of …".
 
 ### Time measurement data:
-Time measurement data terms may be defined differently depending on whether they measure the duration of a process or mark a point or range of time (such as the time on a clock or date on a calendar, respectively) at which the process occurs. In the first case, the label begins with "duration of …". Calendar date labels begin with "date of …", and time points begin with "time of …". However, "lethal insecticide time …" terms are labeled thusly for user-friendliness and to avoid needlessly complex labels.  Finally, terms about the frequency of a process over time, such as the number of hours a week one works, are labeled beginning with "number of …" 
+Some class labels begin with phrases used to identify common cases of time measurement data, as follows:
+
+<div align="center">
+
+beginning of label | type of time data represented
+-- | --
+duration of | duration of a process
+date | calendar date
+number of | frequency of processes over time (e.g. number of hours worked per week)
+time of | point in time ([zero-dimensional temporal region](http://purl.obolibrary.org/obo/BFO_0000148))
+
+</div>
+
+However, "lethal insecticide time …" terms are labeled thusly for user-friendliness and to avoid needlessly complex labels.
