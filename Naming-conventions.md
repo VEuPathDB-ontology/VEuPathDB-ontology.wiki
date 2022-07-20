@@ -19,8 +19,7 @@ Some class labels begin with phrases used to identify common cases of time measu
 beginning of label | type of time data represented
 -- | --
 _duration of_ | duration of a process
-_date_ | calendar date
-_number of_ | frequency of processes over time (e.g. number of hours worked per week)
+_date (of)_ | calendar date
 _time of_ | point in time ([zero-dimensional temporal region](http://purl.obolibrary.org/obo/BFO_0000148))
 
 </div>
