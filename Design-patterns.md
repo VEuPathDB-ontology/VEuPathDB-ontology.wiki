@@ -6,54 +6,54 @@ The remaining templates' design patterns for axiom construction are represented 
 
 ### chebi_roles
 
-This template links chemical entities (compounds or mixtures) to applications, which in VEuPath primarily include antibiotics and pesticides. The application terms are imported from ChEBI, in which they are children of CHEBI:role. However, these are imported as children of the upper level ontology term BFO:role.
+This pattern links chemical entities (compounds or mixtures) to applications, which in VEuPath primarily include antibiotics and pesticides. The application terms are imported from ChEBI, in which they are children of CHEBI:role. However, these are imported as children of the upper level ontology term BFO:role.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/chebi-roles.png" height=30% width=30%></div>
 
 ### clinical-chemistry-data
 
-This template links measurement data from clinical laboratory tests to both the detected chemical compound and the specimen in which it was detected. Each term is linked to its chemical compound through the 'is about' relation, while the specimen type is identified through its parent, e.g. 'blood assay datum' imported from OBI.
+This pattern links measurement data from clinical laboratory tests to both the detected chemical compound and the specimen in which it was detected. Each term is linked to its chemical compound through the 'is about' relation, while the specimen type is identified through its parent, e.g. 'blood assay datum' imported from OBI.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/clinical-chemistry-data.png" height=50% width=50%></div>
 
 ### diagnosis
 
-This template links a diagnosis to disease, disorder, or syndrome mentioned in the diagnosis. This design pattern places the term under one of the diagnosis subclasses 'diagnosis at hospital admission' or 'diagnosis at discharge' where applicable.
+This pattern links a diagnosis to disease, disorder, or syndrome mentioned in the diagnosis. This design pattern places the term under one of the diagnosis subclasses 'diagnosis at hospital admission' or 'diagnosis at discharge' where applicable.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/diagnosis.png" height=60% width=60%></div>
 
 ### insecticide-resistance
 
-This template links each [insecticide concentration measurement datum](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/issues/77) to its unit of measurement.
+This pattern links each [insecticide concentration measurement datum](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/issues/77) to its unit of measurement.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/insecticide-resistance.png" height=60% width=60%></div>
 
 ### presence-data
 
-This template contains children of 'presence of organism in specimen', which all have boolean values and indicate whether an organism was detected in a specimen by an assay, given the types of organism, assay, and specimen. As with the clinical-chemistry-data template, this template uses the 'is about' relation to link the identified organism, and also uses the is_specified_output_of relation to link the assay. This aspect of the design pattern separating the axioms provides more reasoning efficiency than indirectly linking the organism as the measurand in an assay. Similarly to the clinical-chemistry-data template, the specimen type is identified in an upper-level term.
+This pattern contains children of 'presence of organism in specimen', which all have boolean values and indicate whether an organism was detected in a specimen by an assay, given the types of organism, assay, and specimen. As with the clinical-chemistry-data template, this template uses the 'is about' relation to link the identified organism, and also uses the is_specified_output_of relation to link the assay. This aspect of the design pattern separating the axioms provides more reasoning efficiency than indirectly linking the organism as the measurand in an assay. Similarly to the clinical-chemistry-data template, the specimen type is identified in an upper-level term.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/presence-data.png"></div>
 
 ### protein-variant
 
-This template links data about genetic pesticide resistance to specific protein variants and wild types. https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/issues/97
+This pattern links data about genetic pesticide resistance to specific protein variants and wild types. https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/issues/97
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/protein-variant.png" height=30% width=30%></div>
 
 ### raw-data
 
-This template is similar to the presence-data template, except the terms are children of 'organism identification data' and represent the output of an assay (such as the number of DNA copies from PCR) rather than boolean data.
+This pattern is similar to the presence-data template, except the terms are children of 'organism identification data' and represent the output of an assay (such as the number of DNA copies from PCR) rather than boolean data.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/raw-data.png"></div>
 
 ### symptom-duration
 
-This template links time measurement data of the durations of symptom processes to the symptoms themselves.
+This pattern links time measurement data of the durations of symptom processes to the symptoms themselves.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/symptom-duration.png" height=50% width=50%></div>
 
 ### threshold-cycle
 
-This template is for special cases of “raw data” terms that are specifically [threshold cycle values](http://purl.obolibrary.org/obo/STATO_0000190). Labels and definitions for these terms include the phrase "threshold cycle".
+This pattern is for special cases of “raw data” terms that are specifically [threshold cycle values](http://purl.obolibrary.org/obo/STATO_0000190). Labels and definitions for these terms include the phrase "threshold cycle".
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/threshold-cycle.png"></div>
