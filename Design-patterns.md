@@ -1,30 +1,30 @@
-The VEuPathDB ontology uses ROBOT templates to automate creation of terms that follow common patterns and to ensure consistency in their axiom construction and annotations. While most of the templates add axioms to the terms that follow a design pattern, other templates serve only to annotate the terms. As examples, VEuPathDB has an [obsolete template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/obsolete.tsv) to place [deprecated terms](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/obsolete.owl) and annotate them to provide reasons for deprecation and identify replacement terms where applicable, and the [display_labels template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/display_labels.tsv) annotates terms with web display labels. The [general template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/general.tsv) adds one or more of various types of axioms.
+The VEuPathDB ontology uses [ROBOT templates](http://robot.obolibrary.org/template) to automate creation of modules to add terms that follow common patterns and to ensure consistency in axiom construction and annotations. While most of the templates add axioms to terms that follow a design pattern, other templates serve only to annotate the terms. As examples, VEuPathDB has an **obsolete** [template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/obsolete.tsv) and [module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/obsolete.owl) to place deprecated terms and annotate them to provide reasons for deprecation and identify replacement terms where applicable, and the **display_labels** [template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/display_labels.tsv) and [module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/display_labels.owl) annotate terms with web display labels. The **general** [template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/general.tsv) and [module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/general.owl) adds one or more of various types of axioms.
 
 The remaining templates' design patterns for axiom construction are represented below in the following images. The first image is the legend, which indicates how, for each design pattern image, the term being defined (bold) and the category of each entity in the axiom (color coding) are represented.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/legend.png" height=12% width=12%></div>
 
-### [chebi_roles](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/chebi_roles.tsv)
+### chebi_roles
 
-This pattern links chemical entities (compounds or mixtures) to applications, which in VEuPath primarily include antibiotics and pesticides. The application terms are imported from ChEBI, in which they are children of CHEBI:role. However, these are imported as children of the upper level ontology term BFO:role.
+This pattern ([template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/chebi_roles.tsv)) ([module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/chebi_roles.owl)) links chemical entities (compounds or mixtures) to applications, which in VEuPath primarily include antibiotics and pesticides. The application terms are imported from ChEBI, in which they are children of CHEBI:role. However, these are imported as children of the upper level ontology term BFO:role.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/chebi-roles.png" height=30% width=30%></div>
 
-### [clinical-chemistry-data](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/clinical-chemistry-data.tsv)
+### clinical-chemistry-data
 
-This pattern links measurement data from clinical laboratory tests to both the detected chemical compound and the specimen in which it was detected. Each term is linked to its chemical compound through the 'is about' relation, while the specimen type is identified through its parent, e.g. 'blood assay datum' imported from OBI.
+This pattern ([template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/clinical-chemistry-data.tsv)) ([module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/clinical-chemistry-data.owl)) links measurement data from clinical laboratory tests to both the detected chemical compound and the specimen in which it was detected. Each term is linked to its chemical compound through the 'is about' relation, while the specimen type is identified through its parent, e.g. 'blood assay datum' imported from OBI.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/clinical-chemistry-data.png" height=50% width=50%></div>
 
-### [diagnosis](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/diagnosis.tsv)
+### diagnosis
 
-This pattern links a diagnosis to disease, disorder, or syndrome mentioned in the diagnosis. This design pattern places the term under one of the diagnosis subclasses 'diagnosis at hospital admission' or 'diagnosis at discharge' where applicable.
+This pattern ([template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/diagnosis.tsv)) ([module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/diagnosis.owl)) links a diagnosis to a disease, disorder, or syndrome mentioned in the diagnosis. This design pattern places the term under one of the diagnosis subclasses [diagnosis at hospital admission](http://purl.obolibrary.org/obo/EUPATH_0000638) or [diagnosis at discharge](http://purl.obolibrary.org/obo/EUPATH_0000321) where applicable.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/diagnosis.png" height=60% width=60%></div>
 
 ### [insecticide-resistance](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/insecticide_resistance.tsv)
 
-This pattern links each [insecticide concentration measurement datum](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/issues/77) to its unit of measurement.
+This pattern links each [insecticide concentration measurement datum](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/insecticide_resistance.owl) to its unit of measurement.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/insecticide-resistance.png" height=60% width=60%></div>
 
