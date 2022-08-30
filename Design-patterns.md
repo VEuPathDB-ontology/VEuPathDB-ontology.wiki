@@ -30,7 +30,7 @@ This pattern links each [insecticide concentration measurement datum](https://gi
 
 ### presence-data
 
-This pattern contains children of 'presence of organism in specimen', which all have boolean values and indicate whether an organism was detected in a specimen by an assay, given the types of organism, assay, and specimen. As with the clinical-chemistry-data template, this template uses the 'is about' relation to link the identified organism, and also uses the is_specified_output_of relation to link the assay. This aspect of the design pattern separating the axioms provides more reasoning efficiency than indirectly linking the organism as the measurand in an assay. Similarly to the clinical-chemistry-data template, the specimen type is identified in an upper-level term.
+This pattern contains children of [presence of organism in specimen](http://purl.obolibrary.org/obo/EUPATH_0000762), which all have boolean values and indicate whether an organism was detected in a specimen by an assay, given the types of organism, assay, and specimen. As with the clinical-chemistry-data template, this template uses the 'is about' relation to link the identified organism, and also uses the is_specified_output_of relation to link the assay. This aspect of the design pattern separating the axioms provides more reasoning efficiency than indirectly linking the organism as the measurand in an assay. Similarly to the clinical-chemistry-data template, the specimen type is identified in an upper-level term.
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/presence-data.png"></div>
 
