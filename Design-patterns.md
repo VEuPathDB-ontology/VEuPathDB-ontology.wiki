@@ -4,7 +4,7 @@ Many terms in the VEuPathDB ontology follow common patterns in the way they are 
 
 ### chebi_roles
 
-This pattern ([template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/chebi_roles.tsv)) ([module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/chebi_roles.owl)) links chemical entities (compounds or mixtures) to their roles (uses), which in VEuPath primarily include antibiotic and pesticide roles. These role terms are imported from ChEBI, in which they are children of CHEBI:role, but BFO:role, rather than CHEBI:role, is the designated parent of these role terms in the VEuPathDB ontology.
+This pattern ([template](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/templates/chebi_roles.tsv)) ([module](https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/modules/chebi_roles.owl)) links chemical entities (compounds or mixtures) to their roles (uses), which in VEuPath primarily include antibiotic and pesticide roles. These role terms are imported from the ChEBI ontology, where they are children of CHEBI:role, but BFO:role (rather than CHEBI:role) is the designated parent of these terms in the VEuPathDB ontology. That decision is tentative since [developers of COB and RO are attempting to resolve the issue of the two 'role' terms](https://github.com/oborel/obo-relations/issues/467).
 
 <div align="center"><img src="https://github.com/VEuPathDB-ontology/VEuPathDB-ontology/blob/master/src/ontology/diagrams/chebi-roles.png" height=30% width=30%></div>
 
