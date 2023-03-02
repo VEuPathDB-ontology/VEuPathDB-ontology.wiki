@@ -28,12 +28,12 @@ When received a new issue tracker,
  - If not, but the term is not VEuPathDB specific. We may consider to submit the term to appropriate external OBO ontology.
  - Otherwise, add the term in the VEuPathDB ontology and create pull request.
 For adding new term in the VEuPathDB ontology, following annotations should be provided if available:
- - label
- - definition
- - definition source 
- - term editor/dc:contributor (both person name and ORCID if available)
- - term tracker item
- - ontology term requester
+    - label
+    - definition
+    - definition source 
+    - term editor/dc:contributor (both person name and ORCID if available)
+    - term tracker item
+    - ontology term requester
 
 **Non-NTR issues**
 1. The assignee will first comment on the issue including but not limited to propose the solution. Then let the issue submitter or other ontology developer review the issue.
