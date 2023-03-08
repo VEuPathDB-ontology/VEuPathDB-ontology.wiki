@@ -25,7 +25,7 @@ When received a new issue tracker,
 3. After approved by the term requester, the assignee will ask the ontology developer to review the issue.
 4. After approved by both term requester and ontology developers:
  - If the term mapped to the external OBO ontology term, the assignee will import the term in the VEuPathDB ontology and create pull request
- - If not, but the term is not VEuPathDB specific. We may consider to submit the term to appropriate external OBO ontology.
+ - If not, but the term is not VEuPathDB specific, we may consider to submit the term to the appropriate external OBO ontology.
  - Otherwise, add the term in the VEuPathDB ontology and create pull request.
 For adding new term in the VEuPathDB ontology, following annotations should be provided if available:
     - label
